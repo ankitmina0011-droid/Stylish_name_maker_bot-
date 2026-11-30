@@ -33,7 +33,6 @@ ADMIN_IDS = {8485299821}
 
 CHANNELS = (
     ("@X_Ankitsopurts", "https://t.me/X_Ankitsopurts"),
-    ("@yutabothub", "https://t.me/yutabothub"),
 )
 
 DB_NAME = "bot_users.db"
