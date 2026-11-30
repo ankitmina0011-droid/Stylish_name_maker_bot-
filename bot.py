@@ -72,11 +72,11 @@ DESIGNS = {
         "💓{name}:)",
         "𓂃 ࣪˖ ִֶָ {name} 🎀",
         "⌁{name}༎‌꯭",
-        "•𝁘ໍ𓈒𝀚‌🦚⃝⃪{name}𓆪ꪾˎ𓂃ֶꪳ",
+        "•𝁘ໍ𓈒𝀚‌🦚⃝⃪{ name}𓆪ꪾˎ𓂃ֶꪳ",
         "⏤‌‌‌‌{name}‌Ꭼ𝚴Ѻ™🐉",
         # ---- new premium designs ----
-        "𐏓𐏓꯭꯭ ⃪꯭꯭꯭꯭꯭🇲꯭꯭꯭꯭꯭꯭꯭꯭꯭꯭ɢ֟፝]꯭꯭꯭꯭〠꯭꯭꯭꯭꯭᭄꯭꯭꯭꯭{name_dec}𝅃꯭᳚𝆺꯭𝅥",
-        "𐏓𐏓꯭꯭ ⃪꯭꯭꯭꯭꯭🇲꯭꯭꯭꯭꯭꯭꯭꯭꯭꯭ɢ֟፝]꯭꯭꯭꯭〠꯭꯭꯭꯭꯭᭄꯭꯭꯭꯭{name_dec}᪳̄᪻᪱𝅃꯭᳚𝆺꯭𝅥",
+        "𐏓𐏓꯭꯭ ⃪꯭꯭꯭꯭꯭🇲꯭꯭꯭꯭꯭꯭꯭꯭꯭꯭ɢ֟፝]꯭꯭꯭꯭〠꯭꯭꯭꯭꯭᭄꯭꯭꯭꯯{name_dec}𝅃꯭᳚𝆺꯭𝅥",
+        "𐏓𐏓꯭꯭ ⃪꯭꯭꯭꯭꯭🇲꯭꯭꯭꯭꯭꯭꯭꯭꯭꯭ɢ֟፝]꯭꯭꯭꯯〠꯭꯭꯯꯭꯭᭄꯭꯭꯭꯯{name_dec}᪳̄᪻᪱𝅃꯭᳚𝆺꯭𝅥",
         "𝄀𝅛᷼𝄀𓋈𝆭𖡡꯭𖧹꯭⃔𖤓꯭𝆭{name_dec}⃜⃛𖤓꯭⃕𖧹꯭𝆭𖡡𓋈𝄀᷼𝅛𝄀",
         "⎯꯭꯭᪵⎯꯭꯭̽🍂꯭꯭͎᪳ ⃪꯭꯭{name_dec}𝅃꯭꯭𝆺꯭꯭𝅥⎯꯭꯭⟶꯭꯭͇̽",
         "⊹₊𓏲{name}𝆊 🐩ᩚ᮫",
@@ -84,65 +84,65 @@ DESIGNS = {
         "ᯓ𓆰꧊᱂ {name} ꧊᱂ 🤍",
         ".𝁘ໍ {name} ~ ♡ ™| 𓂃•",
         "⏤꯭꯭͟͟͞🦅⃝⃪꯭꯭꯭꯭⌯꯭꯭‖꯭꯭ට{name_dec}‖꯭꯭ ꯭꯭ ꯭꯭⤹꯭꯭🤍𓍯꯭꯭𓂃꯭꯭",
-        "⋆꯭꯭⎯꯭꯭𝅃꯭꯭᳚𝆺꯭꯭𝅥༎꯭꯭ࠫ{name_dec}༎꯭꯭ࠫ٭⃪꯭꯭⃜🔥꯭꯭𝆺꯭꯭𝅥𔘓꯭꯭𖥫꯭꯭",
+        "⋆꯭꯭⎯꯭꯭𝅃꯭꯭᳚𝆺꯭꯭𝅥༎꯭꯭ࠫ{ name_dec}༎꯭꯭ࠫ٭⃪꯭꯭⃜🔥꯭꯭𝆺꯭꯭𝅥𔘓꯭꯭𖥫꯭꯭",
         "⃪🇲ʀ֟፝ {name}𝅃᳚𝆺𝅥",
-        "𐏓𐏓 ⃪🇲ʀ֟፝]〠᭄{name}𝅃᳚𝆺𝅥",
-        "⟶͇̽ꭘ꯭͓̽ꗝ༎꯭꯭ࠫ{name_dec}𝆺꯭𝅥🐰꯭༎꯭ࠫ⛧꯭ٖٖٖٖٖٖٜٖٖٖٖ",
+        "𐏓𐏓 ⃪🇲ʀ֟፝]〠᭄{ name}𝅃᳚𝆺𝅥",
+        "⟶͇̽ꭘ꯭͓̽ꗝ༎꯭꯭ࠫ{ name_dec}𝆺꯭𝅥🐰꯭༎꯭ࠫ⛧꯭ٖٖٖٖٖٖٜٖٖٖٖ",
         "🝐꯭𐏓꯭꯭➺꯭𝅯𝅯ͥͥͥͥͥͥ⃟꯭ⷨⷨⷨⷨ𓆩꯭〭⃛〬𓆩꯭{name_dec}𝆺𝅥⸼̶꯭͠♥️꯭།͢ ꯭𝄄꯭꯭꯭꯭𝄄⃪꯭꯭꯭𝅯",
-        "⋆⎯꯭̽𝅃꯭᳚𝆺𝅥༎ࠫ𝆺꯭𝅥{name_dec}༎ࠫ٭⃪꯭꯭꯭⃜🫀꯭𝆺꯭𝅥𔘓•꯭◡̈",
+        "⋆⎯꯭̽𝅃꯭᳚𝆺𝅥༎ࠫ𝆺꯭𝅥{ name_dec}༎ࠫ٭⃪꯭꯭꯭⃜🫀꯭𝆺꯭𝅥𔘓•꯭◡̈",
         "𓄂꯭꯭‌≛⃝꯭꯭꯭‌꯭𒉓꯭꯭‌꯭{name_dec}˝꯭꯭꯭😈꯭𐎭꯭❥꯭┼",
         "ᯓ꯭𓆰𝅃꯭᳚ ⃪♔꯭͢༎꯭𓄂️꯭{name_dec}🔥|ا꯭🜲꯭ ꯭༏༏",
-        "🝐꯭𐏓꯭꯭𝄄꯭꯭꯭꯭𝄄꯭꯭꯭❚🧿꯭{name}‌ا۬͢𝆺𝅥⃝❤️‍🩹𝄄꯭꯭𝄄꯭꯭꯭",
-        "⏤֯🍫᭥{name}⎯᪳ꭙ",
-        "⟶͇̽ꭘ꯭͓̽ꗝ༎꯭꯭ࠫ{name_dec}𝆺꯭𝅥🤳༎꯭ࠫ⛧꯭ٖٖٖٖٖٖٜٖٖٖٖ",
+        "🝐꯭𐏓꯭꯭𝄄꯭꯭꯭꯭𝄄꯭꯭꯭❚🧿꯭{ name}‌ا۬͢𝆺𝅥⃝❤️‍🩹𝄄꯭꯭𝄄꯭꯭꯯",
+        "⏤֯🍫᭥{ name}⎯᪳ꭙ",
+        "⟶͇̽ꭘ꯭͓̽ꗝ༎꯭꯭ࠫ{ name_dec}𝆺꯭𝅥🤳༎꯭ࠫ⛧꯭ٖٖٖٖٖٖٜٖٖٖٖ",
         "●꯭꯭⏤꯭꯭͟͟͞͞🕊️꯬꯭꯭𓆩꯭꯭{name_dec}𓆪꯭꯭̥ ꯭꯭𝅥‌꯭꯭𝆬‌꯭꯭°꯭꯭🪼꯭꯭᪳⎯꯭꯭ͯ⟶꯭꯭⋆꯭꯭",
     ],
 
     "aesthetic": [
-        "⎯꯭‌🤍⃝〭𝆭〬{name} -꯭᪵ᥫ꯭᭡𓂃꯭ ,",
+        "⎯꯭‌🤍⃝〭𝆭〬{ name} -꯭᪵ᥫ꯭᭡𓂃꯭ ,",
         "ꞋꞌꞋ{name} 🎀 𓄹",
-        "𝀚𝆭‌ꪳ{name}🦋𝅯‌𓂃",
+        "𝀚𝆭‌ꪳ{ name}🦋𝅯‌𓂃",
         "⎯᪵⎯𐎓⃝꯭꯭🌷꯭ ⃪꯭{name}𝄄꯭𝆺꯭꯭𝆭💗",
         "⤹⌯ {name}⤹°𝅯⃮𖹭᷎᷉",
-        "⎯⎯‌꯭꯭{name} ꯭🌷",
-        "꯭𝆭𝆭‌‌{name}𝆭 ⃝꯭𝆹𝅥‌‌☜꯭",
-        "🌷꧍{name}𔘓‌𝆟🫧𓂃ꪸ𝆔.",
-        "✧⃝꯭✨𓆩{name}𓆪✨⃝꯭✧ °🦋°",
+        "⎯⎯‌꯭꯭{ name} ꯭🌷",
+        "꯭𝆭𝆭‌‌{ name}𝆭 ⃝꯭𝆹𝅥‌‌☜꯭",
+        "🌷꧍{ name}𔘓‌𝆟🫧𓂃ꪸ𝆔.",
+        "✧⃝꯭✨𓆩{ name}𓆪✨⃝꯭✧ °🦋°",
         "ㅤㅤ⏤ {name} 🤍",
         "••ᯓ❥ {name} ‹‹/𝟑",
-        "🌙꯭𓆩꯭{name}𓆪꯭🌙 °👼🏻°",
+        "🌙꯭𓆩꯭{ name}𓆪꯭🌙 °👼🏻°",
         "🪷𐬹𓍼 {name} 𓍢ִ໋🪷",
-        "🦅👑꯭{name}꯭👑🦅 𝂈✨",
+        "🦅👑꯭{ name}꯭👑🦅 𝂈✨",
         "🌸⃝〬𓆩 {name} 𓆪⃝〬🌸 𝂈🤍",
     ],
 
     "fancy": [
         "𝐍𝐀𝐌𝐄 𝐌𝐀𝐊𝐄𝐑 𝐁𝐎𝐓 ♥🥀:\n{name}",
-        "⎯᪵⎯⎯᪶᳚𓆩᪶𝆅{name}𖾓ᷱ᪳𑩖𝂨",
-        "⋆⎯⃪{name}𖾓ᷱ᪳𝁛",
-        "𝂃{name}𝞃",
-        "𝀚᧘{name}𝁛゙˳ ໋",
-        "⎯ٜ𝅃⃪᳚🎨ꤦꤦꤦٜ ⃪⃝{name}•⃪ꤦꤦٜ᭡ᰪ𓂃",
-        "⎯ ⃪💝⃪{name}⃪𝆅",
-        "⋆𝁘ໍ🍥ꠦꠋ{name}𔓎᪳𔓗๋𓂃",
-        "𝁘〬᧘{name}𝁜๎",
-        "|𝆺𝅥𝆭⋆{name}𝆺𝅥.🫀",
-        "⎯𝅃᳚♥️ ⃪⃝{name}•᭡𝆭ᥫ᭡゙𓂃",
-        "🤍⃝⃪᪲🩷⃖{name}🌸᪵᪳᪳𝆺𝅥𝆬⎯⟶᯦",
-        "⎯࣮ໍ𝁘゙ฺ𝆆{name}👒⃪𝁛ࣰ໋",
-        "⎯ࣲ⎯ꪷ꯬៱{name}⎯𐚁𝆆𝁛𝆥",
-        "𝁑𝁠{name}𝇄𝆆🦩𝁜",
-        "𓆩⃪〭〬🍭⃪⃕⃔ໍ{name}💕𝆭⎯⎯𝁤",
-        "𓆩֪ۤ{name}᭧",
-        "⃪⃛ ៱{name}𓂃𝆊᪽🐼",
-        "•{name}🖤",
-        "⟶‌‌𓆩〭〬༲🥃{name} ༎ࠫ🖤",
-        "🌸⃝⃘⃜{name}♡︎〭〬𓆪⟶",
-        "🎬-★𓆩⃝{name}𓆪★-🛍",
-        "⟶‌‌𓆩〭〬༲🥃 {name} ༎ࠫ🖤⟵‌",
-        "𝁎🕷⃟⃪ {name} 🕸️˵𝁛",
-        "𝁘𝂅⬎‌‌{name}🤍⬎‌",
-        "🐼꯭🧋⃝⃨⃜ {name} 🧋꯭⃝⃨⃜🐼",
+        "⎯᪵⎯⎯᪶᳚𓆩᪶𝆅{ name}𖾓ᷱ᪳𑩖𝂨",
+        "⋆⎯⃪{ name}𖾓ᷱ᪳𝁛",
+        "𝂃{ name}𝞃",
+        "𝀚᧘{ name}𝁛゙˳ ໋",
+        "⎯ٜ𝅃⃪᳚🎨ꤦꤦꤦٜ ⃪⃝{ name}•⃪ꤦꤦٜ᭡ᰪ𓂃",
+        "⎯ ⃪💝⃪{ name}⃪𝆅",
+        "⋆𝁘ໍ🍥ꠦꠋ{ name}𔓎᪳𔓗๋𓂃",
+        "𝁘〬᧘{ name}𝁜๎",
+        "|𝆺𝅥𝆭⋆{ name}𝆺𝅥.🫀",
+        "⎯𝅃᳚♥️ ⃪⃝{ name}•᭡𝆭ᥫ᭡゙𓂃",
+        "🤍⃝⃪᪲🩷⃖{ name}🌸᪵᪳᪳𝆺𝅥𝆬⎯⟶᯦",
+        "⎯࣮ໍ𝁘゙ฺ𝆆{ name}👒⃪𝁛ࣰ໋",
+        "⎯ࣲ⎯ꪷ꯬៱{ name}⎯𐚁𝆆𝁛𝆥",
+        "𝁑𝁠{ name}𝇄𝆆🦩𝁜",
+        "𓆩⃪〭〬🍭⃪⃕⃔ໍ{ name}💕𝆭⎯⎯𝁤",
+        "𓆩֪ۤ{ name}᭧",
+        "⃪⃛ ៱{ name}𓂃𝆊᪽🐼",
+        "•{ name}🖤",
+        "⟶‌‌𓆩〭〬༲🥃{ name} ༎ࠫ🖤",
+        "🌸⃝⃘⃜{ name}♡︎〭〬𓆪⟶",
+        "🎬-★𓆩⃝{ name}𓆪★-🛍",
+        "⟶‌‌𓆩〭〬༲🥃 { name} ༎ࠫ🖤⟵‌",
+        "𝁎🕷⃟⃪ { name} 🕸️˵𝁛",
+        "𝁘𝂅⬎‌‌{ name}🤍⬎‌",
+        "🐼꯭🧋⃝⃨⃜ { name} 🧋꯭⃝⃨⃜🐼",
     ],
 }
 
@@ -622,7 +622,7 @@ async def is_joined(uid, context):
         return True
 
     try:
-        # Both channels are mandatory. Verify each one before allowing access.
+        # Verify the required channel before allowing access.
         for channel_id, _channel_url in CHANNELS:
             member = await context.bot.get_chat_member(channel_id, uid)
             joined = (
@@ -645,16 +645,15 @@ async def is_joined(uid, context):
 
 def join_keyboard():
     return InlineKeyboardMarkup([
-        [btn("📢 Join Channel 1", url=CHANNELS[0][1])],
-        [btn("📢 Join Channel 2", url=CHANNELS[1][1])],
-        [btn("✅ I've Joined Both", callback_data="check_join", style="success")],
+        [btn("📢 Join X Ankit Support", url=CHANNELS[0][1])],
+        [btn("✅ I've Joined", callback_data="check_join", style="success")],
     ])
 
 
 async def ask_to_join(message):
     await message.reply_text(
-        "🔒 Please join both channels first, then tap "
-        "\"I've Joined Both\" to continue.",
+        "🔒 Please join X Ankit Support first, then tap "
+        "\"I've Joined\" to continue.",
         reply_markup=join_keyboard(),
     )
 
