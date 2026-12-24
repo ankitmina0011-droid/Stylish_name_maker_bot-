@@ -33,7 +33,7 @@ from telegram.ext import (
 # =====================================================
 
 TOKEN = os.environ.get("BOT_TOKEN", "").strip()
-ADMIN_IDS = {8485299821}
+ADMIN_IDS = {6557792617}
 
 CHANNELS = (
     ("@X_Ankitsopurts", "https://t.me/X_Ankitsopurts"),
