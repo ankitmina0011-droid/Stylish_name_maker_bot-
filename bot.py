@@ -39,7 +39,7 @@ TOKEN = os.environ.get("BOT_TOKEN", "").strip()
 ADMIN_IDS = {6557792617}
 
 CHANNELS = (
-    ("@X_Ankitsopurts", "https://t.me/X_Ankitsopurts"),
+    ("@x_arviksupport", "https://t.me/x_arviksupport"),
 )
 
 DB_NAME = "bot_users.db"
