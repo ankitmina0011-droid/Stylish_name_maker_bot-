@@ -27,6 +27,9 @@ from telegram.ext import (
     ContextTypes,
     filters,
 )
+from telegram.request import HTTPXRequest
+
+import premium
 
 # =====================================================
 # BOT SETTINGS
@@ -1151,6 +1154,9 @@ def help_text(uid):
             "/admin - Open the admin panel",
             "/setstart - Reply to a video/photo/text to set the start message",
             "/resetstart - Reset the start message to default",
+            "/emoji - Add premium emojis",
+            "/addpack - Add a premium emoji pack",
+            "/clearemoji - Remove all premium emojis",
             "/broadcast - Send a message to all users",
             "/cancelbroadcast - Cancel a broadcast",
         ]
@@ -1647,6 +1653,90 @@ async def broadcast_message(update, context):
 
 
 # =====================================================
+# PREMIUM EMOJI (ADMIN)
+# =====================================================
+
+def load_premium_emojis():
+    try:
+        premium.set_map(json.loads(get_setting("premium_emojis") or "{}"))
+    except ValueError:
+        logger.warning("Saved premium emojis are corrupted, ignoring them.")
+
+
+def save_premium_emojis(new_items):
+    premium.set_map({**premium.EMOJI, **new_items})
+    set_setting("premium_emojis", premium.dumps())
+
+
+async def emoji_command(update, context):
+    """/emoji followed by premium emojis (or reply to a message that has them)."""
+    message = update.effective_message
+    if not is_admin(update.effective_user.id):
+        await message.reply_text("⛔ Admin only.")
+        return
+
+    found = {}
+    for source in (message.reply_to_message, message):
+        if not source:
+            continue
+        for parse in (source.parse_entities, source.parse_caption_entities):
+            for entity, char in parse(["custom_emoji"]).items():
+                found[char] = entity.custom_emoji_id
+
+    if not found:
+        await message.reply_text(
+            f"Send /emoji followed by premium emojis. Saved: {len(premium.EMOJI)}"
+        )
+        return
+
+    save_premium_emojis(found)
+    await message.reply_text(
+        f"✅ Added {len(found)}. Total: {len(premium.EMOJI)}\n\nPreview: {' '.join(found)}"
+    )
+
+
+async def addpack_command(update, context):
+    """/addpack https://t.me/addemoji/PackName"""
+    message = update.effective_message
+    if not is_admin(update.effective_user.id):
+        await message.reply_text("⛔ Admin only.")
+        return
+
+    if not context.args:
+        await message.reply_text("Usage: /addpack https://t.me/addemoji/PackName")
+        return
+
+    pack = context.args[0].rstrip("/").split("/")[-1]
+    try:
+        sticker_set = await context.bot.get_sticker_set(pack)
+    except BadRequest:
+        await message.reply_text("❌ Pack not found.")
+        return
+
+    found = {}
+    for sticker in sticker_set.stickers:
+        key = sticker.emoji
+        # Emojis added earlier by hand are not overwritten.
+        if sticker.custom_emoji_id and key and key.replace("\ufe0f", "") not in premium.EMOJI:
+            found.setdefault(key, sticker.custom_emoji_id)
+
+    save_premium_emojis(found)
+    await message.reply_text(
+        f"✅ Added {len(found)} from this pack. Total: {len(premium.EMOJI)}"
+    )
+
+
+async def clearemoji_command(update, context):
+    if not is_admin(update.effective_user.id):
+        await update.effective_message.reply_text("⛔ Admin only.")
+        return
+
+    premium.set_map({})
+    delete_setting("premium_emojis")
+    await update.effective_message.reply_text("♻️ Premium emojis cleared.")
+
+
+# =====================================================
 # CHANNEL JOIN VERIFICATION
 # =====================================================
 
@@ -1676,7 +1766,24 @@ def main():
 
     init_db()
 
-    app = Application.builder().token(TOKEN).build()
+    load_premium_emojis()
+
+    bot = premium.PremiumBot(
+        token=TOKEN,
+        request=HTTPXRequest(connection_pool_size=256),
+        get_updates_request=HTTPXRequest(),
+    )
+    app = Application.builder().bot(bot).build()
+
+    # Auto reactions: runs first and never delays the other handlers.
+    app.add_handler(
+        MessageHandler(
+            filters.UpdateType.MESSAGE & ~filters.StatusUpdate.ALL,
+            premium.auto_react,
+            block=False,
+        ),
+        group=-2,
+    )
 
     # Broadcast handlers run before regular text handlers.
     app.add_handler(CommandHandler("broadcast", broadcast_command), group=-1)
@@ -1695,6 +1802,9 @@ def main():
     app.add_handler(CommandHandler("admin", admin_command))
     app.add_handler(CommandHandler("setstart", setstart_command))
     app.add_handler(CommandHandler("resetstart", resetstart_command))
+    app.add_handler(CommandHandler("emoji", emoji_command))
+    app.add_handler(CommandHandler("addpack", addpack_command))
+    app.add_handler(CommandHandler("clearemoji", clearemoji_command))
 
     callbacks = [
         (check_join_callback, r"^check_join$"),
